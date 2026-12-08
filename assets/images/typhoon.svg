@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t d">
+<title id="t">Typhoon</title><desc id="d">Original educational illustration for household disaster preparedness.</desc>
+<rect width="900" height="420" rx="32" fill="#e1eee5"/><circle cx="730" cy="95" r="58" fill="#f2c59d"/>
+<path d="M0 310 Q180 240 350 310 T700 290 T900 300 V420 H0Z" fill="#b8d4c2"/>
+<path d="M0 350 Q220 290 420 350 T900 330 V420 H0Z" fill="#8fb9a2"/>
+<rect x="275" y="165" width="330" height="190" rx="14" fill="#fffefa" stroke="#176b58" stroke-width="8"/>
+<path d="M245 180 L440 55 L635 180" fill="none" stroke="#176b58" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="410" y="245" width="70" height="110" rx="8" fill="#d66a3a"/><rect x="315" y="210" width="65" height="60" rx="7" fill="#b9d8e3"/><rect x="500" y="210" width="65" height="60" rx="7" fill="#b9d8e3"/>
+<circle cx="440" cy="112" r="36" fill="#f4d9bd"/><path d="M400 107 Q440 45 480 107" fill="#172d2b"/>
+<text x="55" y="80" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#176b58">READY PH / TYPHOON</text>
+<text x="55" y="125" font-family="Arial,sans-serif" font-size="22" fill="#172d2b">Typhoon</text>
+<text x="55" y="390" font-family="Arial,sans-serif" font-size="18" fill="#172d2b">READY PH · Preparedness starts at home</text></svg>
